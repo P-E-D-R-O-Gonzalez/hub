@@ -80,6 +80,14 @@
       "panel_title": ""
     },
     {
+      "type": "link",
+      "enabled": true,
+      "title": "Civic Hub",
+      "description": "Explore civic resources and ways to participate.",
+      "button_label": "Open Civic Hub",
+      "url": "/civic-hub/"
+    },
+    {
       "type": "embed",
       "enabled": true,
       "title": "Fontana TV",
