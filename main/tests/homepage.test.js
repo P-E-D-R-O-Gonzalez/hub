@@ -7,7 +7,8 @@ const content = JSON.parse(readFileSync(new URL('../src/data/homepage.json', imp
 test('existing homepage migrates with its eight cards and footer', () => {
   const home = readHomepage(content);
   assert.equal(home.sections.length, 8);
-  assert.equal(home.footer_links.length, 3);
+  assert.equal(home.footer_links.length, 4);
+  assert.ok(home.footer_links.some(link => link.label === 'Civic Hub' && link.url === '/civic-hub/')); 
   assert.equal(home.sections[3].embed_url, 'https://example.com');
 });
 
@@ -25,3 +26,4 @@ test('unsafe URLs and incomplete interactive cards fail the build', () => {
   assert.throws(() => readHomepage({ sections: [{ ...content.sections[0], button_label: '' }] }));
   assert.throws(() => readHomepage({ sections: [content.sections[7], content.sections[7]] }));
 });
+
