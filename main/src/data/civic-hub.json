@@ -77,6 +77,15 @@
       "button_label": "View Results",
       "embed_url": "https://www.livevoterturnout.com/ENR/sanbernardinocaenr/3/en/Index_3.html",
       "description": "San Bernardino County Certified Final Results"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "Fontana Data",
+      "button_label": "Load City Data",
+      "embed_url": "https://arcg.is/01ejfO0",
+      "url": "https://data.fontanaca.gov/",
+      "description": "Explore city maps and public data."
     }
   ]
 }
