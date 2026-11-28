@@ -45,7 +45,7 @@
       "description": "City of Fontana\n\nCapital Improvement Plans"
     },
     {
-      "type": "embed",
+      "type": "link",
       "enabled": true,
       "title": "Demographics",
       "description": "US Census Fontana's Demographics",
