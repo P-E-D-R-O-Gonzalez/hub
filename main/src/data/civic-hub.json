@@ -1,3 +1,30 @@
 {
-  "sections": []
+  "sections": [
+    {
+      "type": "link",
+      "enabled": true,
+      "title": "Fontana Calendar",
+      "description": "Meetings, agendas and attachments.",
+      "url": "https://fontana.legistar.com/Calendar.aspx",
+      "button_label": "View Calendar"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "Fontana TV",
+      "description": "Watch the local city broadcast.",
+      "button_label": "Load Fontana TV",
+      "url": "https://watchkfon.fontana.org/internetchannel/watch-now?site=1&channel=1",
+      "embed_url": "https://watchkfon.fontana.org/internetchannel/?site=1&channel=1"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "On Demand Videos",
+      "description": "Watch recorded city programs",
+      "button_label": "Load Videos",
+      "url": "https://watchkfon.fontana.org/internetchannel/gallery/2?site=1&channel=1",
+      "embed_url": "https://watchkfon.fontana.org/internetchannel/?site=1&channel=1"
+    }
+  ]
 }
