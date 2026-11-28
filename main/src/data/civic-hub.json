@@ -68,6 +68,15 @@
       "description": "The Housing Department focuses on increasing, preserving, and improving housing that is affordable and livable for all Fontana residents. The department is the home of the Fontana Housing Authority, founded in 1952. ",
       "button_label": "View Info",
       "url": "https://www.fontanaca.gov/421/Housing"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "Election Results",
+      "url": "https://www.livevoterturnout.com/ENR/sanbernardinocaenr/3/en/Index_3.html",
+      "button_label": "View Results",
+      "embed_url": "https://www.livevoterturnout.com/ENR/sanbernardinocaenr/3/en/Index_3.html",
+      "description": "San Bernardino County Certified Final Results"
     }
   ]
 }
