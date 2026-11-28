@@ -52,6 +52,22 @@
       "embed_url": "https://www.census.gov/search-results.html?searchType=web&cssp=SERP&q=Fontana+city%2C+California&search%3Atab=Tables#search",
       "url": "https://www.census.gov/search-results.html?searchType=web&cssp=SERP&q=Fontana+city%2C+California&search%3Atab=Tables#search",
       "button_label": "View Demographics"
+    },
+    {
+      "type": "link",
+      "enabled": true,
+      "title": "Homelessness",
+      "button_label": "View Info",
+      "url": "https://www.fontanaca.gov/3687/Homeless-Solution-Services",
+      "description": "Fontana's Homeless Solution Services"
+    },
+    {
+      "type": "link",
+      "enabled": true,
+      "title": "Housing",
+      "description": "The Housing Department focuses on increasing, preserving, and improving housing that is affordable and livable for all Fontana residents. The department is the home of the Fontana Housing Authority, founded in 1952. ",
+      "button_label": "View Info",
+      "url": "https://www.fontanaca.gov/421/Housing"
     }
   ]
 }
