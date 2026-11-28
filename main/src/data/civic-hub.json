@@ -25,6 +25,15 @@
       "button_label": "Load Videos",
       "url": "https://watchkfon.fontana.org/internetchannel/gallery/2?site=1&channel=1",
       "embed_url": "https://watchkfon.fontana.org/internetchannel/?site=1&channel=1"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "City Council",
+      "url": "https://www.fontanaca.gov/69/City-Council",
+      "embed_url": "https://www.fontanaca.gov/69/City-Council",
+      "button_label": "See City Council",
+      "description": "View Mayor + Council Member\nCity Website may not be up to date"
     }
   ]
 }
