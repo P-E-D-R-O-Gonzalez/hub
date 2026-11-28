@@ -1,6 +1,14 @@
 {
   "sections": [
     {
+      "type": "link",
+      "enabled": true,
+      "title": "Civic Hub",
+      "description": "Explore civic resources and ways to participate.",
+      "button_label": "Open Civic Hub",
+      "url": "/civic-hub/"
+    },
+    {
       "type": "embed",
       "enabled": true,
       "title": "Caltrans Quick Map",
@@ -60,24 +68,6 @@
       "url": "/ice/",
       "embed_url": "",
       "panel_title": ""
-    },
-    {
-      "type": "link",
-      "enabled": true,
-      "title": "Civic Hub",
-      "description": "Explore civic resources and ways to participate.",
-      "button_label": "Open Civic Hub",
-      "url": "/civic-hub/"
-    },
-    {
-      "type": "embed",
-      "enabled": true,
-      "title": "Fontana TV",
-      "description": "Watch the local city broadcast.",
-      "button_label": "Load Fontana TV",
-      "url": "https://watchkfon.fontana.org/internetchannel/watch-now?site=1&channel=1",
-      "embed_url": "https://watchkfon.fontana.org/internetchannel/watch-now?site=1&channel=1",
-      "panel_title": "Fontana TV"
     },
     {
       "type": "embed",
