@@ -34,6 +34,15 @@
       "embed_url": "https://www.fontanaca.gov/69/City-Council",
       "button_label": "See City Council",
       "description": "View Mayor + Council Member\nCity Website may not be up to date"
+    },
+    {
+      "type": "link",
+      "enabled": true,
+      "title": "Development Projects",
+      "url": "https://data.fontanaca.gov/apps/06abe56b074d42b6951f800d08767b21/explore",
+      "embed_url": "https://data.fontanaca.gov/apps/06abe56b074d42b6951f800d08767b21/explore",
+      "button_label": "See Progress",
+      "description": "City of Fontana\n\nCapital Improvement Plans"
     }
   ]
 }
