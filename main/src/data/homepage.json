@@ -70,16 +70,6 @@
       "panel_title": ""
     },
     {
-      "type": "embed",
-      "enabled": true,
-      "title": "Fontana Data",
-      "description": "Explore city maps and public data.",
-      "button_label": "Load City Data",
-      "url": "https://data.fontanaca.gov/",
-      "embed_url": "https://arcg.is/01ejfO0",
-      "panel_title": "City open data"
-    },
-    {
       "type": "link",
       "enabled": true,
       "title": "Digital Letterbox",
@@ -91,7 +81,7 @@
       "type": "link",
       "enabled": true,
       "title": "About Fontana",
-      "description": "Learn more about Fontana",
+      "description": "Learn more about Fontana\nComing Soon!",
       "button_label": "More Fontana",
       "url": "/fontana"
     }
