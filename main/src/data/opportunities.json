@@ -1,3 +1,59 @@
 {
-  "sections": []
+  "sections": [
+    {
+      "type": "link",
+      "enabled": true,
+      "title": "Linkedin Jobs",
+      "button_label": "View Jobs",
+      "url": "https://www.linkedin.com/jobs/search-results/?currentJobId=4492857043&keywords=Hiring%20jobs%20fontana%20ca",
+      "description": ""
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "Glassdoor Jobs",
+      "button_label": "View Jobs",
+      "url": "https://www.glassdoor.com/Job/fontana-jobs-SRCH_IL.0,7_IC1147081.htm",
+      "embed_url": "https://www.glassdoor.com/Job/fontana-jobs-SRCH_IL.0,7_IC1147081.htm"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "Indeed Jobs",
+      "button_label": "View Jobs",
+      "url": "https://www.indeed.com/l-fontana,-ca-jobs.html?vjk=519bdcd482303a6a",
+      "embed_url": "https://www.indeed.com/l-fontana,-ca-jobs.html?vjk=519bdcd482303a6a"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "ZipRecruiter Jobs",
+      "button_label": "View Jobs",
+      "url": "https://www.ziprecruiter.com/Jobs/-in-Fontana,CA?lk=uOZ5awbL8fF0j22ZOsf8pg",
+      "embed_url": "https://www.ziprecruiter.com/Jobs/-in-Fontana,CA?lk=uOZ5awbL8fF0j22ZOsf8pg"
+    },
+    {
+      "type": "link",
+      "enabled": true,
+      "title": "City Of Fontana Jobs",
+      "button_label": "View Jobs",
+      "url": "https://www.governmentjobs.com/careers/fontanaca"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "title": "Snagajob Jobs",
+      "button_label": "View Jobs",
+      "url": "https://www.snagajob.com/find-jobs/w-fontana,+ca",
+      "embed_url": "https://www.snagajob.com/find-jobs/w-fontana,+ca"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
+      "button_label": "View Jobs",
+      "url": "https://www.kaiserpermanentejobs.org/location/fontana-jobs/641/6252001-5332921-5391726-5349755/4",
+      "embed_url": "https://www.kaiserpermanentejobs.org/location/fontana-jobs/641/6252001-5332921-5391726-5349755/4",
+      "title": "Kaiser Permanente Jobs"
+    }
+  ]
 }
