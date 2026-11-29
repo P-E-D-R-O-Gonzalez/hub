@@ -9,7 +9,7 @@
       "description": ""
     },
     {
-      "type": "embed",
+      "type": "link",
       "enabled": true,
       "title": "Glassdoor Jobs",
       "button_label": "View Jobs",
@@ -17,7 +17,7 @@
       "embed_url": "https://www.glassdoor.com/Job/fontana-jobs-SRCH_IL.0,7_IC1147081.htm"
     },
     {
-      "type": "embed",
+      "type": "link",
       "enabled": true,
       "title": "Indeed Jobs",
       "button_label": "View Jobs",
@@ -25,7 +25,7 @@
       "embed_url": "https://www.indeed.com/l-fontana,-ca-jobs.html?vjk=519bdcd482303a6a"
     },
     {
-      "type": "embed",
+      "type": "link",
       "enabled": true,
       "title": "ZipRecruiter Jobs",
       "button_label": "View Jobs",
@@ -40,7 +40,7 @@
       "url": "https://www.governmentjobs.com/careers/fontanaca"
     },
     {
-      "type": "embed",
+      "type": "link",
       "enabled": true,
       "title": "Snagajob Jobs",
       "button_label": "View Jobs",
@@ -48,7 +48,7 @@
       "embed_url": "https://www.snagajob.com/find-jobs/w-fontana,+ca"
     },
     {
-      "type": "embed",
+      "type": "link",
       "enabled": true,
       "button_label": "View Jobs",
       "url": "https://www.kaiserpermanentejobs.org/location/fontana-jobs/641/6252001-5332921-5391726-5349755/4",
