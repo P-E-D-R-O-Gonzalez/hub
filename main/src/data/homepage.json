@@ -72,18 +72,26 @@
     {
       "type": "link",
       "enabled": true,
-      "title": "Digital Letterbox",
-      "button_label": "Send feedback",
-      "url": "https://forms.gle/iPsVVdThTcscaAPo7",
-      "description": "Suggest a resource, report an outdated link, or share feedback."
-    },
-    {
-      "type": "link",
-      "enabled": true,
       "title": "About Fontana",
       "description": "Learn more about Fontana\nComing Soon!",
       "button_label": "More Fontana",
       "url": "/fontana"
+    },
+    {
+      "type": "link",
+      "enabled": true,
+      "url": "/opportunities",
+      "button_label": "View jobs",
+      "title": "Opportunities",
+      "description": "See opportunties and jobs"
+    },
+    {
+      "type": "link",
+      "enabled": true,
+      "title": "Digital Letterbox",
+      "button_label": "Send feedback",
+      "url": "https://forms.gle/iPsVVdThTcscaAPo7",
+      "description": "Suggest a resource, report an outdated link, or share feedback."
     }
   ],
   "footer_links": [
