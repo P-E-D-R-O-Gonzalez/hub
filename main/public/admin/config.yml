@@ -610,6 +610,31 @@
           ]
         },
         {
+          "name": "advertising",
+          "label": "Advertising",
+          "file": "main/src/data/advertising.json",
+          "format": "json",
+          "fields": [
+            {
+              "name": "publisher_id", "label": "AdSense publisher ID", "widget": "string", "required": false,
+              "hint": "Adds site verification and ads.txt. Leave blank to disable Google ads.",
+              "pattern": ["^(ca-pub-[0-9]{16})?$", "Use ca-pub- followed by 16 digits."]
+            },
+            {
+              "name": "fontana_slot", "label": "About Fontana display ad slot ID", "widget": "string", "required": false,
+              "hint": "Leave blank until approved. Enter the numeric data-ad-slot to activate the responsive ad below the article.",
+              "pattern": ["^[0-9]*$", "Enter digits only."]
+            },
+            {
+              "name": "sponsor_enabled", "label": "Show a local sponsor instead of AdSense on About Fontana",
+              "widget": "boolean", "default": false, "required": false
+            },
+            { "name": "sponsor_name", "label": "Business name (required when enabled)", "widget": "string", "required": false },
+            { "name": "sponsor_url", "label": "HTTPS website (required when enabled)", "widget": "string", "required": false },
+            { "name": "sponsor_image", "label": "Optional banner (PNG, JPEG or WebP)", "widget": "image", "required": false }
+          ]
+        },
+        {
           "name": "branding",
           "label": "Branding",
           "file": "main/src/data/branding.json",

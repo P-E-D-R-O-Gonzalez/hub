@@ -1,5 +1,7 @@
 ---
 import LanguageToggle from '../components/LanguageToggle.astro';
+import { advertising } from '../lib/advertising';
+interface Props { showAds?: boolean }
 import brandingContent from '../data/branding.json';
 import { readBranding } from '../lib/branding';
 const branding = readBranding(brandingContent);
@@ -10,6 +12,11 @@ import '../lib/translations';
 <!doctype html>
 <html lang="en">
 	<head>
+		{advertising.publisher && <meta name="google-adsense-account" content={advertising.publisher} />}
+		{Astro.props.showAds && advertising.publisher && (
+			<script is:inline async crossorigin="anonymous"
+				src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${advertising.publisher}`}></script>
+		)}
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width" />
 		{branding.favicon ? <link rel="icon" href={branding.favicon} /> : <>

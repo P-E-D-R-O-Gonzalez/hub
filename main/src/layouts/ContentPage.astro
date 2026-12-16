@@ -2,15 +2,18 @@
 import Layout from '../layouts/Layout.astro';
 import BackToSite from '../components/BackToSite.astro';
 import Brand from '../components/Brand.astro';
+import AdBanner from '../components/AdBanner.astro';
+import type { Placement } from '../lib/advertising';
 interface Props {
+  placement?: Placement | null;
   title: string;
   hasContent: boolean;
 }
 
-const { title, hasContent } = Astro.props;
+const { title, hasContent, placement } = Astro.props;
 ---
 
-<Layout>
+<Layout showAds={hasContent && !!placement?.slot}>
   <main class="content-page">
     <header class="water-panel">
       <div><Brand /></div>
@@ -18,6 +21,7 @@ const { title, hasContent } = Astro.props;
       <h1>{title}</h1>
     </header>
     {hasContent && <div class="content water-panel"><slot /></div>}
+    {hasContent && placement && <AdBanner placement={placement} />}
   </main>
 </Layout>
 
