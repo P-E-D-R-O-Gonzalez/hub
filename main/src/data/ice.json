@@ -10,13 +10,12 @@
       "button_label": "Open Map"
     },
     {
-      "type": "embed",
+      "type": "link",
       "enabled": true,
-      "title": "ICE Plate Tracker",
-      "description": "National database of confirmed vehicles used in ICE kidnappings.",
-      "button_label": "View Plates",
-      "url": "https://www.stopice.net/platetracker/index.cgi",
-      "embed_url": "https://www.stopice.net/platetracker/index.cgi"
+      "title": "SoCal Bolo",
+      "description": "This database is designed to supplement other tools and databases that track secuestradores in the Southern California area.",
+      "url": "https://socalbolo.com/",
+      "button_label": "View SoCal BOLO"
     },
     {
       "type": "embed",
@@ -48,6 +47,15 @@
     {
       "type": "embed",
       "enabled": true,
+      "title": "ICE Plate Tracker",
+      "description": "National database of confirmed vehicles used in ICE kidnappings.",
+      "button_label": "View Plates",
+      "url": "https://www.stopice.net/platetracker/index.cgi",
+      "embed_url": "https://www.stopice.net/platetracker/index.cgi"
+    },
+    {
+      "type": "embed",
+      "enabled": true,
       "title": "ICE resources",
       "description": "Inland Coalition for Immigrant Justice Resources",
       "url": "https://ic4ij.org/resources",
@@ -62,6 +70,14 @@
       "button_label": "View Toolkit",
       "embed_url": "https://www.ccijustice.org/carrn-toolkit",
       "url": "https://www.ccijustice.org/carrn-toolkit"
+    },
+    {
+      "type": "link",
+      "enabled": true,
+      "url": "https://detentionhelp.org/en",
+      "title": "Detention Help",
+      "description": "ree tool for people in immigration detention, built by trusted nonprofits. It helps you ask a federal court to release you — without a lawyer. ",
+      "button_label": "Find Help"
     },
     {
       "type": "embed",
